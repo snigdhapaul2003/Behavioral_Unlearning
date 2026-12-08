@@ -1,0 +1,4 @@
+transformers>=5.14.1
+peft
+torch
+numpy

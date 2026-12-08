@@ -1,0 +1,12 @@
+{
+  "alpha": 0.05,
+  "quantiles": {
+    "0": 0.5742939114570618,
+    "1": 0.9043133482336998
+  },
+  "usage_aggregation": "max_window_probability",
+  "context_mode": "sliding",
+  "max_length": 2048,
+  "window_overlap": 512,
+  "calibration_pairs": 5069
+}

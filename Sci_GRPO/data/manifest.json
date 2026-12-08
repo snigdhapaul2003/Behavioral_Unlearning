@@ -1,0 +1,12 @@
+{
+  "train_RL": {
+    "positive": 2723,
+    "negative": 2723,
+    "soft_negative": 250
+  },
+  "test_RL": {
+    "positive": 2723,
+    "negative": 2723,
+    "soft_negative": 250
+  }
+}
